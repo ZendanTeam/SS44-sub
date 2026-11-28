@@ -1,15 +1,15 @@
 # 📊 SS44 Stats
 
-- Last update: **2026-11-28 16:00 UTC**
-- Fetched: **10310**
-- Unique valid: **4589**
-- Round1 TCP: **900** → open **544**
-- Round2 TRAFFIC: **544** → 🥇 GOLD **132**
-- Published: **132** (UDP extra **1**, clash **132**)
+- Last update: **2026-11-28 22:28 UTC**
+- Fetched: **10250**
+- Unique valid: **4583**
+- Round1 TCP: **900** → open **536**
+- Round2 TRAFFIC: **536** → 🥇 GOLD **122**
+- Published: **122** (UDP extra **1**, clash **122**)
 
 | Protocol | Count |
 |---|---|
-| hysteria2 | 1 |
-| ss | 70 |
-| vless | 33 |
-| vmess | 28 |
+| hy2 | 1 |
+| ss | 71 |
+| vless | 34 |
+| vmess | 16 |
