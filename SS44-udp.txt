@@ -1,2 +1,0 @@
-hy2://YlijfGmWucFyK7CWFSvhzNw9@103.246.219.152:443?sni=sky1.tw.fastline0927.com#SS44-U-001
-hy2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?sni=sky1.tw.fastline0927.com#SS44-U-002
